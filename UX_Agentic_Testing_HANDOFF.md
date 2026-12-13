@@ -42,6 +42,7 @@ The slides name the skills but do not define them. Section 8 is **my interpretat
 - Figma is source of truth for **look and layout**. Code is source of truth for **behavior**.
 - Local git repo (not synced by OneDrive). User chose `C:\Users\Richard\Desktop\UX_Agentic_Testing`. If that path turns out to be OneDrive-synced, warn the user: `.git` and `node_modules` inside a synced folder cause conflicts.
 - It is a **template**: reusable parts must stay free of project-specific values (no game name, no Figma file key inside agents/skills).
+- **Scope: native HTML + Figma only.** The purpose is to prototype and test UX/UI in HTML and Figma. The game engine is irrelevant here: nothing in this template depends on, asks about, or checks against an engine.
 - Do **not** create a GitHub repo, push, or open PRs unless the user explicitly asks. Don't commit unless asked.
 
 ## 4. The loop
@@ -109,13 +110,13 @@ Suggested Figma base file per project (duplicated for each project): pages **Sty
 
 | Skill | Owner | What it does |
 |---|---|---|
-| `/Start` | Documentarist | Initialise a project from the template: ask game name, genre, target platform/engine, design resolution, Figma file; fill `project/*` and `figma.json`. |
+| `/Start` | Documentarist | Initialise a project from the template: ask game name, genre, input/screen type (e.g. PC, mobile, controller), design resolution, Figma file; fill `project/*` and `figma.json`. |
 | `/Update` | Documentarist | Sync docs after changes: refresh `project/*.md`, `idmap.json`, `states.md` from the current prototype and Figma. |
 | `/Document` | Documentarist | Promote a proven component/pattern: write its spec (purpose, anatomy, states, variants, tokens, do/don't, source prototype) to the md library **and** build it in the Figma Components/Patterns page via `use_figma`. |
 | `/Rule` | UX Governance | Add/change a rule (style, tone, art pillar, flow) with rationale; flag conflicts with existing rules. |
 | `/Component` | UX Governance | Define or look up a component in the library. |
 | `/Pattern` | UX Governance | Define or look up a pattern (composition of components, e.g. reward popup). |
-| `/Check` | Code Base | Verify a prototype against the codebase and rules: reuse of existing components, unique `data-id`s, token usage, feasibility for the target engine. Report violations. |
+| `/Check` | Code Base | Verify a prototype against the prototype codebase (the native HTML/CSS/JS) and the rules: reuse of existing components, unique `data-id`s, token usage, round-trip conventions. Report violations. |
 | `/Imagine` | Prototyping | From the Map + libraries + a feature request, produce 2–3 playable HTML variants using only library tokens/components. No Midjourney. |
 | `/Play` | Prototyping | Open the prototype for a test round and capture the user's feel notes in a structured way (timing, spacing, hierarchy, readability). |
 | `/Remember` | Prototyping | Log decisions and findings to `project/decisions.md` (date, version, what changed, why) so rejected ideas aren't repeated. |
@@ -145,7 +146,7 @@ Success = changed properties applied exactly, JS behavior intact, untouched prop
 
 ## 11. Open questions for the user
 
-- Target engine/platform (HTML is only the prototype format)? Design frame size?
+- Design frame size, and input/screen type (PC, mobile, controller)? (The game engine is out of scope.)
 - A Figma **design** file URL (`/design/…`) to push into, or create a new one?
 - Fonts to use (they must be embeddable/available for the Figma import to look right).
 - The user's notes from the talk — especially what the slide skills actually do, and what the duplicate "Styles Library" means.
