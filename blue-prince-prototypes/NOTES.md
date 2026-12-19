@@ -7,7 +7,7 @@ Playtested by the owner; liked (none tuned yet):
 - 16 Voidgarden (boss bullet-hell)
 - 04 Hollow Crucible (Vampire Survivors arena)
 - 01 Platformer (Mario-Maker style roguelike)
-- 02 Isaac dungeon - could work, but worse than all the others.
+- 19 Floe Brawl (knockback brawl on a built island) - could work, but worse than all the others. (Assumed: it was sent right after 01; unconfirmed.)
 
-Rejected: the other 15 of the 20, plus all earlier Plinko-style rounds.
+Rejected: 02 Isaac dungeon and the other 14 of the 20, plus all earlier Plinko-style rounds.
 Next: push the top picks further, or merge the good parts.
