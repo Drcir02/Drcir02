@@ -11,3 +11,16 @@ Liked by the owner (none tuned yet):
 
 Rejected: 01 Mario-style platformer and the other 14 of the 20, plus all earlier Plinko-style rounds.
 Next: push the top picks further, or merge the good parts.
+
+## Wave 2 feedback (boss bullet-hell, rooms placed by the player)
+- 06 Mansion dash: fine (best of the wave).
+- 01 Mansion colossus, 05 Segment chain: average.
+- 08 Wave mansion: unplayable as built, but the idea is kinda alright.
+- 02 Mansion route: could be good, but is bad as built.
+- 03 Floor builder, 04 Colossus builder, 07 Vertical tower: bad.
+- Wave 1 ideas the owner liked: 08 room-hunt mansion; the idea of 02 power-floor, 10 colossus and 05 segment route.
+
+## Design rule (owner)
+The core gameplay must be a verified, fun genre loop with nothing added by design
+(Megabonk = Vampire Survivors at its core). The level-building layer goes around that core, it must not change it.
+No more building until feedback on what works.
